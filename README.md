@@ -25,3 +25,6 @@ The Game version(s) specific releases are compatible with are mentioned in the R
 - Hide only in VR and keep it on the desktop
 - Minimum NJS the map needs to have for the plugin to be active
 - Configurable Timespans etc
+
+## AI Usage Disclaimer
+*Made with AI assistance; manually reviewed and tested on Beat Saber 1.40.8.*
